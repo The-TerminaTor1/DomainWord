@@ -1,2 +1,0 @@
-# DomainWord
-My react project
